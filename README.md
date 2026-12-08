@@ -76,7 +76,7 @@ The Excel file has a second sheet, **All classified**, listing every post the to
 Requires **Python 3.10 or newer** (the Anthropic SDK does not support older versions). Check yours with `python3 --version`. On macOS the built-in `python3` is often 3.9; install a newer one with `brew install python@3.12` or from [python.org](https://www.python.org/downloads/), then use `python3.12` in place of `python3` below.
 
 ```bash
-git clone <this repo>
+git clone https://github.com/nsarras/investor-leads.git
 cd investor-leads
 python3 -m venv .venv && source .venv/bin/activate
 python -m pip install --upgrade pip
