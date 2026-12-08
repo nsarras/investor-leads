@@ -28,8 +28,9 @@ contains only two files; the tool itself is installed from its public repository
 
 3. **Edit `config.yaml`:** your industries, stages and the email recipients.
 
-4. **Edit the top of `daily.yml`** if needed: `TOOL_REPO` (where to install the tool from),
-   the time and time zone, and the mail server if you do not use Gmail.
+4. **Edit the top of `daily.yml`** if needed: `TOOL_REPO` and `TOOL_REF` (where to install the
+   tool from, and which release), the time and time zone, and the mail server if you do not
+   use Gmail.
 
 5. **Add your keys as secrets.** In the repository: Settings, then Secrets and variables, then
    Actions, then "New repository secret".

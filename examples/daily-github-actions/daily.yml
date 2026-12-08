@@ -28,9 +28,10 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # The repository to install the tool from, and the branch or tag to use.
+  # The repository to install the tool from, and the release to use. A release tag keeps your
+  # daily run on a version you have tried; use `main` for the newest, unreleased code.
   TOOL_REPO: nsarras/investor-leads
-  TOOL_REF: main
+  TOOL_REF: v0.6.0
   # Mail server. These two are not secret; change them if you do not use Gmail.
   SMTP_HOST: smtp.gmail.com
   SMTP_PORT: "587"

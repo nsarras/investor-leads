@@ -1,6 +1,16 @@
 # investor-leads
 
+[![Tests](https://github.com/nsarras/investor-leads/actions/workflows/tests.yml/badge.svg)](https://github.com/nsarras/investor-leads/actions/workflows/tests.yml)
+
 Find investors who are actively funding your industry and stage, from what they posted on LinkedIn and X in the last few days.
+
+Investors say in public what they want to fund. This tool reads those posts every day, so you can write to the ones who are looking right now and skip the cold list.
+
+![Sample output: a spreadsheet of investor leads, strongest first](docs/sample-output.png)
+
+*Sample output with made-up names. The real sheet has more columns, including a link to each post.*
+
+**Want this without the setup?** I'm considering a hosted version that emails you the leads each morning. [Tell me if you'd use it](https://github.com/nsarras/investor-leads/issues/1).
 
 You give it one or more industries and funding stages. It searches recent public posts and uses Claude to find two kinds of lead: investors who posted something that shows they are deploying capital (calls for pitches, new funds, fresh investments), and investors named in other people's posts, such as funding announcements. Each lead goes into a spreadsheet with a confidence level, the evidence, and a link to the post.
 
